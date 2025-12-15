@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  font-family: Science Gothic;
+  text-align: center;
+}
+.registerWrapper {
+  width: 400px;
+  margin: auto;
+}
+
+.input {
+  width: 300px;
+  outline: none;
+}
+
+.labelinput {
+  display: flex;
+  flex-direction: column;
+}
